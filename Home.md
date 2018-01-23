@@ -1,0 +1,1 @@
+Welcome to the blog.bignine.info wiki!
